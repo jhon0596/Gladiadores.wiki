@@ -14,3 +14,8 @@ Operaciones utilizadas:
 * add(valor):agrega el valor al final de la lista.
 * delete (referencia): elimina el nodo con el valor que coincida con la referencia.
 * getSize():obtine el tamaño de la lista
+* setSize(int):modifica el tamaño de lista
+
+# Matriz Dinamica
+
+ 
