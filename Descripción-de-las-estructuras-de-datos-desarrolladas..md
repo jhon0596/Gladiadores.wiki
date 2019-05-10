@@ -17,5 +17,8 @@ Operaciones utilizadas:
 * setSize(int):modifica el tamaño de lista
 
 # Matriz Dinamica
+La matriz dinamica es una estructura con nodos enlazados en ocho direcciones, izquierda, derecha, arriba, abajo, y las cuatro diagonales. Esta recibe los valores x,y correspondientes al numero de filas y columnas deseadas por el usuario y finalmente es creada en tiempo de ejecucion.
 
- 
+Caracteristicas:
+* Posee un puntero al nodo 0,0 denominado start.
+* Los nodos que no se enlzaron a otros por estar en los bordes apunta a un nullpointer
