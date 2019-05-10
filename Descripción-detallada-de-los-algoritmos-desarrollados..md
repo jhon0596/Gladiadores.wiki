@@ -1,4 +1,3 @@
-algoritmos
 # Backtracking
 Consiste en buscar si existe un camino desde un nodo de inicio hasta un nodo final previamente determinados intenetando los caminos disponibles, si no lo encuentra en la primera ramificacion de opciones se devuelve hasta la que le permita buscar por otro camino.
  
